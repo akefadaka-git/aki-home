@@ -40,3 +40,11 @@ jobs:
 
       - name: Build and run unit tests
         run: ./gradlew --no-daemon --stacktrace testDebugUnitTest assembleDebug
+
+      - name: Run HOME intent instrumentation tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          script: ./gradlew --no-daemon --stacktrace connectedDebugAndroidTest
