@@ -2,7 +2,7 @@
 
 ## A1 — Assessment and product direction
 
-<badge>Established</badge>
+**Status: Established**
 
 - Independent native Android launcher.
 - Offline-first/local-only baseline.
@@ -11,7 +11,7 @@
 
 ## A2 — Read-only repository and implementation reconciliation
 
-<badge color="warning">Pending</badge>
+**Status: Pending**
 
 Inspect and record:
 - Repository tree, default branch, commit history, and current baseline SHA.
@@ -25,7 +25,7 @@ Output: an A2 reconciliation ledger with exact paths, evidence, gaps, risks, and
 
 ## A3 — Implementation
 
-<badge color="warning">Not started / gated by A2</badge>
+**Status: Not started; gated by A2**
 
 Candidate implementation sequence, subject to A2 freeze:
 1. Stable launcher entry point and correct HOME role behavior.
@@ -41,7 +41,7 @@ Candidate implementation sequence, subject to A2 freeze:
 
 ## A4 — Exact-SHA verification
 
-<badge color="warning">No evidence yet</badge>
+**Status: No evidence yet**
 
 Required evidence:
 - Exact candidate SHA.
@@ -58,6 +58,6 @@ A test is not passed until its actual result is recorded.
 
 ## A5 — Deployment/release
 
-<badge color="danger">Prohibited — separate authorization required</badge>
+**Status: Prohibited; separate authorization required**
 
 No installation on the user's phone, public release, distribution, production deployment, or release publication is authorized by the current instruction. A4 completion does not automatically authorize A5.
