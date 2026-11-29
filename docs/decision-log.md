@@ -22,3 +22,8 @@ Add a new numbered decision record for every material change. Include:
 - Date and authority/source of approval.
 
 A discussion, suggestion, or unverified assumption is not an accepted decision. Preserve the historical record when a decision is superseded.
+
+
+## Template
+
+Use [the decision record template](decision-template.md) for every new material decision. Do not overwrite or delete historical accepted/rejected records; supersede them with a new ADR.
