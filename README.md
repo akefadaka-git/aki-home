@@ -40,7 +40,8 @@ Every material product, architecture, security, UX, and delivery decision must b
 
 - A1 product direction: established from the project specification.
 - A2 read-only repository reconciliation: complete; findings recorded in [A2 report](docs/a2-reconciliation.md).
-- A3.1 build foundation: implemented and verified on exact source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`; see [build foundation](docs/build-foundation.md).
+- A3.1 build foundation: verified on exact source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`; workflow run [46261452640](https://github.com/akefadaka-git/aki-home/actions/runs/46261452640) passed unit tests and debug assembly.
+- A3.2 HOME intent registration and explicit default-home selection: implemented; exact-SHA CI and emulator instrumentation verification pending.
 - A3.1 CI: workflow run [46261452640](https://github.com/akefadaka-git/aki-home/actions/runs/46261452640) passed unit tests and debug assembly.
 - A5 deployment/release: prohibited until separately authorized.
 
