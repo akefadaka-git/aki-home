@@ -1,0 +1,24 @@
+# Aki Home decision register
+
+This file is the index of durable project decisions. Each material decision must have a record under `docs/decisions/` and an entry here.
+
+| ID | Subject | Status | Record |
+|---|---|---|---|
+| ADR-0001 | Product charter, scope, and identity | Accepted A1 direction | [0001](decisions/0001-product-charter.md) |
+| ADR-0002 | Android platform and architecture | Accepted direction; detailed choices provisional pending A2 | [0002](decisions/0002-platform-architecture.md) |
+| ADR-0003 | UX, visual system, and interaction | Accepted design direction; detailed tokens/flows provisional | [0003](decisions/0003-ux-and-interaction.md) |
+| ADR-0004 | Security, privacy, and backup boundaries | Accepted boundaries; implementation design pending A2 | [0004](decisions/0004-security-privacy-and-backup.md) |
+| ADR-0005 | Phase gates, evidence, and release governance | Accepted | [0005](decisions/0005-project-governance.md) |
+
+## Recording rule
+
+Add a new numbered decision record for every material change. Include:
+- Context and problem.
+- Decision and status (proposed, accepted, superseded, or rejected).
+- Rationale and alternatives considered.
+- Consequences and affected modules.
+- Security/privacy implications where relevant.
+- Validation plan and exact evidence when implemented.
+- Date and authority/source of approval.
+
+A discussion, suggestion, or unverified assumption is not an accepted decision. Preserve the historical record when a decision is superseded.
