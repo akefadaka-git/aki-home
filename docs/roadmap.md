@@ -25,9 +25,9 @@ Output: [A2 reconciliation report](a2-reconciliation.md), [ADR-0006](decisions/0
 
 ## A3 — Implementation
 
-**Status: Ledger frozen; implementation not started**
+**Status: A3.1 build foundation committed; CI verification pending**
 
-Frozen implementation sequence: see [A3 implementation ledger](a3-implementation-ledger.md).
+Frozen implementation sequence: see [A3 implementation ledger](a3-implementation-ledger.md). A3.1 source foundation is committed; see [build foundation](build-foundation.md).
 1. Stable launcher entry point and correct HOME role behavior.
 2. App catalog with activity-level launcher entries and real app icons.
 3. Home layout model, grid, dock, and persistence.
@@ -68,4 +68,4 @@ No installation on the user's phone, public release, distribution, production de
 - Inspected `main` baseline: `dcde73a6dbe5c6f4ba8b2faedcc38f89e7aa701a`
 - A2 report: [a2-reconciliation.md](a2-reconciliation.md)
 - Frozen A3 ledger: [a3-implementation-ledger.md](a3-implementation-ledger.md)
-- A3 implementation has not started. Deployment/release remains prohibited.
+- A3.1 source foundation committed; exact-SHA CI verification pending. A3.2+ not started. Deployment/release remains prohibited.
