@@ -208,7 +208,8 @@ This ledger freezes the authorized implementation scope derived from A1 and A2. 
 - A2 read-only inspection: complete.
 - A2 findings: recorded in `docs/a2-reconciliation.md`.
 - A3 ledger: frozen by this document.
-- A3.1 build foundation: committed; exact-SHA CI verification pending.
+- A3.1 build foundation: verified; workflow run `46261452640` passed unit tests and debug assembly.
+- A3.2 HOME entry/default-home selection: implemented; exact-SHA CI and instrumentation result pending.
 - A3.2 and later implementation: not started.
 - A4 verification: pending A3.1 exact-SHA CI evidence and later feature-level verification.
 - A5 deployment/release: prohibited.
