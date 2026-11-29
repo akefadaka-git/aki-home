@@ -13,6 +13,7 @@ This file is the index of durable project decisions. Each material decision must
 | ADR-0007 | Initial Android build toolchain | Superseded in part by ADR-0008 | [0007](decisions/0007-build-toolchain.md) |
 | ADR-0008 | Stable Android Gradle Plugin correction | Accepted and CI-verified; Compose BOM pin superseded by ADR-0009 | [0008](decisions/0008-stable-agp-correction.md) |
 | ADR-0009 | Compose BOM compatibility with API 37.0 | Accepted and CI-verified; BOM 2026.09.00 passes API 37.0 build | [0009](decisions/0009-compose-bom-api-compatibility.md) |
+| ADR-0010 | Android HOME intent and user-controlled default selection | Accepted; implementation committed; exact-SHA verification pending | [0010](decisions/0010-home-role-selection.md) |
 
 ## Recording rule
 
