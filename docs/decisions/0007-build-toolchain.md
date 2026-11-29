@@ -30,7 +30,7 @@ Use `com.aki.home` as a provisional namespace/application ID for the initial bui
 
 ## Rationale
 
-AGP 9.6 is documented to support API 37, require Gradle 9.8.2, and use JDK 17. Its built-in Kotlin default is 2.4.20. The Compose compiler plugin must match the Kotlin version. The Compose BOM centralizes Compose library versions. A pinned wrapper distribution checksum protects against an unexpected or corrupted Gradle download.
+AGP 9.6 is documented to support API 37, require Gradle 9.8.2, and use JDK 17. Android's API 37 Cinnamon Bun SDK package is currently distributed through the preview channel, so CI explicitly requests sdkmanager channel 3. Its built-in Kotlin default is 2.4.20. The Compose compiler plugin must match the Kotlin version. The Compose BOM centralizes Compose library versions. A pinned wrapper distribution checksum protects against an unexpected or corrupted Gradle download.
 
 A single application module keeps the initial build simple while package boundaries remain available for later separation if justified by implementation complexity.
 
