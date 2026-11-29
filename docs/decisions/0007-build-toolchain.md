@@ -63,3 +63,8 @@ A single application module keeps the initial build simple while package boundar
 - Minimum API 29 remains provisional until compatibility testing.
 - The chosen toolchain is pinned but not considered verified until GitHub Actions reports success on the exact commit.
 - Future dependency/toolchain upgrades require a new decision record and exact-SHA verification.
+
+
+## Supersession notice — 2026-11-29
+
+The AGP 9.6.0 version pin in this decision was not published as a stable Maven plugin and failed exact-SHA CI dependency resolution. It is superseded by [ADR-0008](0008-stable-agp-correction.md). The other ADR-0007 decisions remain unchanged.
