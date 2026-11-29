@@ -48,3 +48,8 @@ AGP 9.5 is the published stable line and officially supports API 37. Its documen
 - No application source changes are required for this correction.
 - The API 37 compile/target decision remains unchanged.
 - A3.1 remains unverified until the corrected exact-SHA CI run passes both unit tests and debug assembly.
+
+
+## Supersession notice — 2026-11-29
+
+The Compose BOM 2026.11.01 pin in this decision resolved Compose 1.13.0 artifacts requiring compile API 37.1, while the frozen A2 compile API is 37.0. That BOM pin is superseded by [ADR-0009](0009-compose-bom-api-compatibility.md); all other ADR-0008 decisions remain unchanged.
