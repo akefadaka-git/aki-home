@@ -17,14 +17,14 @@
 | JDK | 17 (Temurin in CI) |
 | Kotlin | 2.4.20 via AGP built-in Kotlin |
 | Compose Compiler Gradle plugin | 2.4.20 |
-| Compose BOM | 2026.11.01 |
+| Compose BOM | 2026.09.00 |
 | Activity Compose | 1.13.0 |
 | compileSdk / targetSdk | 37 / 37 |
 | minSdk | 29 (provisional) |
 
 The Gradle distribution URL is pinned to the official HTTPS distribution host and the official published SHA-256 is configured in `gradle-wrapper.properties`. The wrapper JAR is sourced from the Gradle v9.8.2 source tag and its checksum is recorded from Gradle's official checksum reference.
 
-AGP 9.5.1 supports API 37, requires at least Gradle 9.6.0, and uses JDK 17. Gradle 9.8.2 is pinned as the distribution. Kotlin 2.4.20 is aligned through the Compose compiler Gradle plugin; the Compose compiler plugin is pinned to the matching Kotlin version. The Compose BOM and Activity Compose versions are pinned in the version catalog.
+AGP 9.5.1 supports API 37, requires at least Gradle 9.6.0, and uses JDK 17. Gradle 9.8.2 is pinned as the distribution. Kotlin 2.4.20 is aligned through the Compose compiler Gradle plugin; the Compose compiler plugin is pinned to the matching Kotlin version. The Compose BOM and Activity Compose versions are pinned in the version catalog. Compose BOM 2026.09.00 maps core Compose UI/foundation/animation/runtime to stable 1.12.1, compatible with API 37.0.
 
 ## Foundation contents
 
@@ -47,6 +47,8 @@ CI installs Android SDK package `platforms;android-37.0` from the Android Cinnam
 ## Evidence
 
 - Initial toolchain failure: run 46261085863 (AGP 9.6.0 plugin not found; that version was not published as stable).
+- Compose AAR metadata failure: run 46261264405 (Compose 1.13.0 requires compile API 37.1; project is frozen at API 37.0).
+- Compose BOM correction: [ADR-0009](decisions/0009-compose-bom-api-compatibility.md).
 - Corrected toolchain decision: [ADR-0008](decisions/0008-stable-agp-correction.md).
 - Source commit SHA: pending corrected toolchain CI run.
 - GitHub Actions run ID/result: pending.
