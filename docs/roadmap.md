@@ -11,7 +11,7 @@
 
 ## A2 — Read-only repository and implementation reconciliation
 
-**Status: Pending**
+**Status: Complete**
 
 Inspect and record:
 - Repository tree, default branch, commit history, and current baseline SHA.
@@ -21,13 +21,13 @@ Inspect and record:
 - License, README, contribution/security documentation, and repository metadata.
 - Build/test reproducibility and any existing failures.
 
-Output: an A2 reconciliation ledger with exact paths, evidence, gaps, risks, and a frozen implementation sequence. No implementation changes during A2.
+Output: [A2 reconciliation report](a2-reconciliation.md), [ADR-0006](decisions/0006-a2-platform-and-build-baseline.md), and the frozen [A3 implementation ledger](a3-implementation-ledger.md). No application source/build files were changed during inspection.
 
 ## A3 — Implementation
 
-**Status: Not started; gated by A2**
+**Status: Ledger frozen; implementation not started**
 
-Candidate implementation sequence, subject to A2 freeze:
+Frozen implementation sequence: see [A3 implementation ledger](a3-implementation-ledger.md).
 1. Stable launcher entry point and correct HOME role behavior.
 2. App catalog with activity-level launcher entries and real app icons.
 3. Home layout model, grid, dock, and persistence.
@@ -61,3 +61,11 @@ A test is not passed until its actual result is recorded.
 **Status: Prohibited; separate authorization required**
 
 No installation on the user's phone, public release, distribution, production deployment, or release publication is authorized by the current instruction. A4 completion does not automatically authorize A5.
+
+
+## A2 baseline evidence
+
+- Inspected `main` baseline: `dcde73a6dbe5c6f4ba8b2faedcc38f89e7aa701a`
+- A2 report: [a2-reconciliation.md](a2-reconciliation.md)
+- Frozen A3 ledger: [a3-implementation-ledger.md](a3-implementation-ledger.md)
+- A3 implementation has not started. Deployment/release remains prohibited.
