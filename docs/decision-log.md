@@ -9,6 +9,7 @@ This file is the index of durable project decisions. Each material decision must
 | ADR-0003 | UX, visual system, and interaction | Accepted design direction; detailed tokens/flows provisional | [0003](decisions/0003-ux-and-interaction.md) |
 | ADR-0004 | Security, privacy, and backup boundaries | Accepted boundaries; implementation design pending A2 | [0004](decisions/0004-security-privacy-and-backup.md) |
 | ADR-0005 | Phase gates, evidence, and release governance | Accepted | [0005](decisions/0005-project-governance.md) |
+| ADR-0006 | A2 Android platform and build baseline | Accepted for A3; min SDK/namespace provisional | [0006](decisions/0006-a2-platform-and-build-baseline.md) |
 
 ## Recording rule
 
@@ -27,3 +28,9 @@ A discussion, suggestion, or unverified assumption is not an accepted decision. 
 ## Template
 
 Use [the decision record template](decision-template.md) for every new material decision. Do not overwrite or delete historical accepted/rejected records; supersede them with a new ADR.
+
+
+## Phase evidence
+
+- [A2 read-only repository reconciliation](a2-reconciliation.md) — complete; inspected baseline `dcde73a6dbe5c6f4ba8b2faedcc38f89e7aa701a`.
+- [Frozen A3 implementation ledger](a3-implementation-ledger.md) — implementation scope and acceptance criteria.
