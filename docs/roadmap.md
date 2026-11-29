@@ -25,10 +25,10 @@ Output: [A2 reconciliation report](a2-reconciliation.md), [ADR-0006](decisions/0
 
 ## A3 — Implementation
 
-**Status: A3.1 build foundation verified**
+**Status: A3.1 verified; A3.2 implementation committed, verification pending**
 
 Frozen implementation sequence: see [A3 implementation ledger](a3-implementation-ledger.md). A3.1 source foundation is committed; see [build foundation](build-foundation.md).
-1. Stable launcher entry point and correct HOME role behavior.
+1. Stable launcher entry point and correct HOME role behavior — implemented on `main`; explicit RoleManager request and system settings path; instrumentation pending.
 2. App catalog with activity-level launcher entries and real app icons.
 3. Home layout model, grid, dock, and persistence.
 4. App drawer and local search.
