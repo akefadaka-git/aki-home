@@ -40,7 +40,7 @@ AGP 9.5 is the published stable line and officially supports API 37. Its documen
 - AGP 9.5 release notes: https://developer.android.com/build/releases/agp-9-5-0-release-notes
 - AGP 9.5 compatibility: API 37, Gradle 9.6.0 minimum, JDK 17.
 - AGP 9.6.0 Maven publication was not found as a stable version; official API reference lists it among preview releases.
-- Verification of corrected 9.5.1 build: pending next exact-SHA CI run.
+- Verification of corrected 9.5.1 build: passed in workflow run [46261452640](https://github.com/akefadaka-git/aki-home/actions/runs/46261452640), source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`.
 
 ## Consequences
 
