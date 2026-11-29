@@ -1,1 +1,62 @@
-# aki-home
+# Aki Home
+
+**An independent, offline-first Android home-screen launcher built for deep personalization, useful app discovery, and privacy-respecting local control.**
+
+Aki Home is a native Android launcher project. It provides a customizable home screen and app-launching experience; it is not an operating-system replacement and does not claim privileged control over Android or Samsung system surfaces.
+
+## Product direction
+
+- Futuristic, adaptive, highly customizable launcher experience.
+- Offline-first and local-only by default.
+- Multiple home layouts, smart local app search, themes, icon customization, widgets, and configurable gestures.
+- Local privacy features with clearly documented Android security boundaries.
+- User-controlled local backup and restore.
+- No cloud accounts, cloud sync, remote AI, telemetry, advertising, or mandatory network access in v1.
+
+## Platform and architecture
+
+- Native Android; Kotlin and Jetpack Compose.
+- Modular MVVM/repository architecture.
+- Room for structured local data; DataStore for preferences.
+- Android PackageManager for launcher activity discovery.
+- AppWidgetHost for Android widgets.
+- Android Keystore and BiometricPrompt for supported local protection flows.
+- System document picker for user-directed backup and restore.
+- Provisional minimum API 29; compile/target API 36 pending compatibility validation.
+
+## Project governance
+
+The project follows gated delivery:
+
+1. **A1 — Assessment and specification:** define scope, constraints, and decisions.
+2. **A2 — Read-only reconciliation:** inspect the repository, environment, dependencies, and implementation baseline; freeze the implementation ledger.
+3. **A3 — Implementation:** implement only authorized, frozen scope.
+4. **A4 — Exact-SHA verification:** build, test, inspect, and record evidence against the exact commit.
+5. **A5 — Deployment/release:** separate explicit gate. No deployment, installation, publication, or release is authorized by the current project instruction.
+
+Every material product, architecture, security, UX, and delivery decision must be recorded in `docs/decisions/` and indexed in `docs/decision-log.md`. Superseded decisions remain in history; changes require a new decision record rather than silently rewriting history.
+
+## Current status
+
+- A1 product direction: established from the project specification.
+- A2 repository and implementation reconciliation: pending.
+- A3 implementation: not yet verified or authorized beyond the A1/A2 gate.
+- A4 evidence: none recorded.
+- A5 deployment/release: prohibited until separately authorized.
+
+See:
+- [Product charter](docs/decisions/0001-product-charter.md)
+- [Architecture decisions](docs/decisions/0002-platform-architecture.md)
+- [UX and behavior decisions](docs/decisions/0003-ux-and-interaction.md)
+- [Security and privacy decisions](docs/decisions/0004-security-privacy-and-backup.md)
+- [Project governance](docs/decisions/0005-project-governance.md)
+- [Roadmap and acceptance criteria](docs/roadmap.md)
+- [Decision register](docs/decision-log.md)
+
+## Non-goals for v1
+
+Replacing Android, the lock screen, notification shade, or privileged system UI; root access; cloud synchronization; user accounts; remote administration; online theme stores; advertising/tracking; and remote AI services.
+
+## Status discipline
+
+Do not describe a feature as implemented, tested, secure, or production-ready without repository evidence and an exact commit SHA. Do not claim a build or device test passed unless the corresponding run/device evidence is recorded.
