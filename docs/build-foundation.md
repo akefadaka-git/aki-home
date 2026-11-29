@@ -50,11 +50,11 @@ CI installs Android SDK package `platforms;android-37.0` from the Android Cinnam
 - Compose AAR metadata failure: run 46261264405 (Compose 1.13.0 requires compile API 37.1; project is frozen at API 37.0).
 - Compose BOM correction: [ADR-0009](decisions/0009-compose-bom-api-compatibility.md).
 - Corrected toolchain decision: [ADR-0008](decisions/0008-stable-agp-correction.md).
-- Source commit SHA: pending corrected toolchain CI run.
-- GitHub Actions run ID/result: pending.
-- Unit test result: pending.
-- Debug APK build result: pending.
-- Manifest permission audit: source inspection pending exact-commit verification.
+- Source commit SHA: `155e419e120dcf17b348d6ca5aad28e34f7b555b`.
+- GitHub Actions run ID/result: `46261452640` — passed.
+- Unit test result: passed.
+- Debug APK build result: passed.
+- Manifest permission audit: passed by source inspection; no permissions declared.
 - No physical-device installation or deployment performed.
 
 ## Scope boundary
