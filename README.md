@@ -39,9 +39,9 @@ Every material product, architecture, security, UX, and delivery decision must b
 ## Current status
 
 - A1 product direction: established from the project specification.
-- A2 repository and implementation reconciliation: pending.
-- A3 implementation: not yet verified or authorized beyond the A1/A2 gate.
-- A4 evidence: none recorded.
+- A2 read-only repository reconciliation: complete; findings recorded in [A2 report](docs/a2-reconciliation.md).
+- A3 implementation ledger: frozen in [A3 implementation ledger](docs/a3-implementation-ledger.md); implementation not started.
+- Android build/test evidence: none; the repository has no application source or Gradle project yet.
 - A5 deployment/release: prohibited until separately authorized.
 
 See:
@@ -50,6 +50,9 @@ See:
 - [UX and behavior decisions](docs/decisions/0003-ux-and-interaction.md)
 - [Security and privacy decisions](docs/decisions/0004-security-privacy-and-backup.md)
 - [Project governance](docs/decisions/0005-project-governance.md)
+- [A2 reconciliation](docs/a2-reconciliation.md)
+- [A3 implementation ledger](docs/a3-implementation-ledger.md)
+- [A2 platform/build decision](docs/decisions/0006-a2-platform-and-build-baseline.md)
 - [Roadmap and acceptance criteria](docs/roadmap.md)
 - [Decision register](docs/decision-log.md)
 
