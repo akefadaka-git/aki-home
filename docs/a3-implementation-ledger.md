@@ -46,9 +46,9 @@ This ledger freezes the authorized implementation scope derived from A1 and A2. 
 - Create minimal Compose activity and application theme.
 - Establish reproducible debug build and CI.
 
-**Implementation status:** Source foundation committed; CI verification pending. See [A3.1 build foundation](build-foundation.md) and [ADR-0007](decisions/0007-build-toolchain.md).
+**Implementation status:** Source foundation committed; CI verification pending. See [A3.1 build foundation](build-foundation.md), [ADR-0007](decisions/0007-build-toolchain.md), and [ADR-0008](decisions/0008-stable-agp-correction.md).
 
-**Pinned toolchain:** AGP 9.6.0; Gradle 9.8.2; JDK 17; Kotlin/Compose compiler 2.4.20; Compose BOM 2026.11.01; Activity Compose 1.13.0.
+**Pinned toolchain:** AGP 9.5.1; Gradle 9.8.2; JDK 17; Kotlin/Compose compiler 2.4.20; Compose BOM 2026.11.01; Activity Compose 1.13.0. See [ADR-0008](decisions/0008-stable-agp-correction.md).
 
 **Acceptance**
 - Wrapper invokes the pinned Gradle distribution.
