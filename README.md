@@ -16,13 +16,13 @@ Aki Home is a native Android launcher project. It provides a customizable home s
 ## Platform and architecture
 
 - Native Android; Kotlin and Jetpack Compose.
-- Modular MVVM/repository architecture.
-- Room for structured local data; DataStore for preferences.
+- Single Android app module initially, with clear MVVM/repository package boundaries.
+- Local persistence selected by need; Room/DataStore are candidate tools, not mandatory dependencies.
 - Android PackageManager for launcher activity discovery.
 - AppWidgetHost for Android widgets.
 - Android Keystore and BiometricPrompt for supported local protection flows.
 - System document picker for user-directed backup and restore.
-- Provisional minimum API 29; compile/target API 36 pending compatibility validation.
+- Provisional minimum API 29; compile/target API 37 per ADR-0006, subject to build and compatibility verification.
 
 ## Project governance
 
