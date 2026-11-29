@@ -46,16 +46,17 @@ This ledger freezes the authorized implementation scope derived from A1 and A2. 
 - Create minimal Compose activity and application theme.
 - Establish reproducible debug build and CI.
 
-**Implementation status:** Source foundation committed; CI verification pending. See [A3.1 build foundation](build-foundation.md), [ADR-0007](decisions/0007-build-toolchain.md), and [ADR-0008](decisions/0008-stable-agp-correction.md), and [ADR-0009](decisions/0009-compose-bom-api-compatibility.md).
+**Implementation status:** Verified on exact source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`; workflow run `46261452640` passed. See [A3.1 build foundation](build-foundation.md), [ADR-0007](decisions/0007-build-toolchain.md), and [ADR-0008](decisions/0008-stable-agp-correction.md), and [ADR-0009](decisions/0009-compose-bom-api-compatibility.md).
 
 **Pinned toolchain:** AGP 9.5.1; Gradle 9.8.2; JDK 17; Kotlin/Compose compiler 2.4.20; Compose BOM 2026.09.00; Activity Compose 1.13.0. See [ADR-0008](decisions/0008-stable-agp-correction.md).
 
 **Acceptance**
-- Wrapper invokes the pinned Gradle distribution.
-- `:app:assembleDebug` succeeds in CI.
-- Kotlin compilation and Compose setup succeed.
+- Wrapper invokes the pinned Gradle 9.8.2 distribution and validates the configured SHA-256.
+- `:app:assembleDebug` succeeds in CI (run `46261452640`).
+- Kotlin compilation and Compose setup succeed (run `46261452640`).
 - Manifest contains no INTERNET permission, no QUERY_ALL_PACKAGES, and no unapproved privileged permissions.
 - Build configuration exposes API 37 target and API 29 provisional minimum.
+- `:app:testDebugUnitTest` passes in CI (run `46261452640`).
 - CI performs build/test only; no artifact publication or deployment.
 
 ### A3.2 — Launcher entry and default-home flow
