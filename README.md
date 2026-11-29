@@ -22,7 +22,7 @@ Aki Home is a native Android launcher project. It provides a customizable home s
 - AppWidgetHost for Android widgets.
 - Android Keystore and BiometricPrompt for supported local protection flows.
 - System document picker for user-directed backup and restore.
-- Provisional minimum API 29; compile/target API 37 per ADR-0006, subject to build and compatibility verification.
+- Provisional minimum API 29; compile/target API 37. Pinned build stack: AGP 9.6.0, Gradle 9.8.2, JDK 17, Kotlin 2.4.20, Compose BOM 2026.11.01.
 
 ## Project governance
 
@@ -40,8 +40,8 @@ Every material product, architecture, security, UX, and delivery decision must b
 
 - A1 product direction: established from the project specification.
 - A2 read-only repository reconciliation: complete; findings recorded in [A2 report](docs/a2-reconciliation.md).
-- A3 implementation ledger: frozen in [A3 implementation ledger](docs/a3-implementation-ledger.md); implementation not started.
-- Android build/test evidence: none; the repository has no application source or Gradle project yet.
+- A3.1 build foundation: committed; exact-SHA CI verification pending. See [build foundation](docs/build-foundation.md).
+- A3.1 build/test evidence: pending exact-commit CI result.
 - A5 deployment/release: prohibited until separately authorized.
 
 See:
@@ -53,6 +53,8 @@ See:
 - [A2 reconciliation](docs/a2-reconciliation.md)
 - [A3 implementation ledger](docs/a3-implementation-ledger.md)
 - [A2 platform/build decision](docs/decisions/0006-a2-platform-and-build-baseline.md)
+- [A3.1 build-toolchain decision](docs/decisions/0007-build-toolchain.md)
+- [A3.1 build foundation](docs/build-foundation.md)
 - [Roadmap and acceptance criteria](docs/roadmap.md)
 - [Decision register](docs/decision-log.md)
 
