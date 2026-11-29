@@ -42,7 +42,7 @@ AGP 9.6 supports API 37 and requires Gradle 9.8.2 with JDK 17. AGP 9.6 supplies 
 ./gradlew --no-daemon --stacktrace testDebugUnitTest assembleDebug
 ```
 
-CI installs Android SDK platform 37 and Build Tools 37.0.0, then runs the command above on JDK 17.
+CI installs Android SDK platform 37 from the Android Cinnamon Bun Preview channel (channel 3) and Build Tools 37.0.0, then runs the command above on JDK 17. API 37 is currently distributed as a preview-channel SDK package; the project compile/target API choice remains 37.
 
 ## Evidence
 
