@@ -9,7 +9,7 @@
 
 | Component | Version / setting |
 |---|---|
-| Android Gradle Plugin | 9.6.0 |
+| Android Gradle Plugin | 9.5.1 |
 | Gradle Wrapper | 9.8.2 |
 | Gradle distribution | `gradle-9.8.2-bin.zip` |
 | Distribution SHA-256 | `21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607` |
@@ -24,7 +24,7 @@
 
 The Gradle distribution URL is pinned to the official HTTPS distribution host and the official published SHA-256 is configured in `gradle-wrapper.properties`. The wrapper JAR is sourced from the Gradle v9.8.2 source tag and its checksum is recorded from Gradle's official checksum reference.
 
-AGP 9.6 supports API 37 and requires Gradle 9.8.2 with JDK 17. AGP 9.6 supplies built-in Kotlin 2.4.20; the Compose compiler plugin is pinned to the matching Kotlin version. The Compose BOM and Activity Compose versions are pinned in the version catalog.
+AGP 9.5.1 supports API 37, requires at least Gradle 9.6.0, and uses JDK 17. Gradle 9.8.2 is pinned as the distribution. Kotlin 2.4.20 is aligned through the Compose compiler Gradle plugin; the Compose compiler plugin is pinned to the matching Kotlin version. The Compose BOM and Activity Compose versions are pinned in the version catalog.
 
 ## Foundation contents
 
@@ -42,11 +42,13 @@ AGP 9.6 supports API 37 and requires Gradle 9.8.2 with JDK 17. AGP 9.6 supplies 
 ./gradlew --no-daemon --stacktrace testDebugUnitTest assembleDebug
 ```
 
-CI installs Android SDK package `platforms;android-37.0` from the Android Cinnamon Bun Preview channel (channel 3) and Build Tools 37.0.0, then runs the command above on JDK 17. The `.0` suffix is part of the preview package identifier; the Gradle `compileSdk` and `targetSdk` values remain 37.
+CI installs Android SDK package `platforms;android-37.0` from the Android Cinnamon Bun Preview channel (channel 3) and Build Tools 36.0.0, then runs the command above on JDK 17. The `.0` suffix is part of the preview package identifier; the Gradle `compileSdk` and `targetSdk` values remain 37.
 
 ## Evidence
 
-- Source commit SHA: pending wrapper/CI commit.
+- Initial toolchain failure: run 46261085863 (AGP 9.6.0 plugin not found; that version was not published as stable).
+- Corrected toolchain decision: [ADR-0008](decisions/0008-stable-agp-correction.md).
+- Source commit SHA: pending corrected toolchain CI run.
 - GitHub Actions run ID/result: pending.
 - Unit test result: pending.
 - Debug APK build result: pending.
