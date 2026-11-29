@@ -1,6 +1,6 @@
 # A3.1 — Reproducible Android build foundation
 
-- **Status:** Source foundation committed; CI verification pending
+- **Status:** Verified — unit tests and debug assembly passed
 - **Branch:** `main`
 - **A2 baseline:** `1ecb38ab7cde5e71c5778f0665970283f944d2d8`
 - **Package namespace/application ID:** `com.aki.home` (provisional; not a distribution identity approval)
