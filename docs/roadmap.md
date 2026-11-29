@@ -25,7 +25,7 @@ Output: [A2 reconciliation report](a2-reconciliation.md), [ADR-0006](decisions/0
 
 ## A3 — Implementation
 
-**Status: A3.1 build foundation committed; CI verification pending**
+**Status: A3.1 build foundation verified**
 
 Frozen implementation sequence: see [A3 implementation ledger](a3-implementation-ledger.md). A3.1 source foundation is committed; see [build foundation](build-foundation.md).
 1. Stable launcher entry point and correct HOME role behavior.
@@ -68,4 +68,4 @@ No installation on the user's phone, public release, distribution, production de
 - Inspected `main` baseline: `dcde73a6dbe5c6f4ba8b2faedcc38f89e7aa701a`
 - A2 report: [a2-reconciliation.md](a2-reconciliation.md)
 - Frozen A3 ledger: [a3-implementation-ledger.md](a3-implementation-ledger.md)
-- A3.1 source foundation committed; exact-SHA CI verification pending. A3.2+ not started. Deployment/release remains prohibited.
+- A3.1 verified at source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`; workflow run `46261452640` passed unit tests and debug assembly. A3.2+ not started. Deployment/release remains prohibited.
