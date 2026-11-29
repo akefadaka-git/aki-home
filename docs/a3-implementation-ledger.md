@@ -46,6 +46,10 @@ This ledger freezes the authorized implementation scope derived from A1 and A2. 
 - Create minimal Compose activity and application theme.
 - Establish reproducible debug build and CI.
 
+**Implementation status:** Source foundation committed; CI verification pending. See [A3.1 build foundation](build-foundation.md) and [ADR-0007](decisions/0007-build-toolchain.md).
+
+**Pinned toolchain:** AGP 9.6.0; Gradle 9.8.2; JDK 17; Kotlin/Compose compiler 2.4.20; Compose BOM 2026.11.01; Activity Compose 1.13.0.
+
 **Acceptance**
 - Wrapper invokes the pinned Gradle distribution.
 - `:app:assembleDebug` succeeds in CI.
@@ -203,6 +207,7 @@ This ledger freezes the authorized implementation scope derived from A1 and A2. 
 - A2 read-only inspection: complete.
 - A2 findings: recorded in `docs/a2-reconciliation.md`.
 - A3 ledger: frozen by this document.
-- A3 implementation: not started by this ledger commit.
-- A4 verification: no evidence.
+- A3.1 build foundation: committed; exact-SHA CI verification pending.
+- A3.2 and later implementation: not started.
+- A4 verification: pending A3.1 exact-SHA CI evidence and later feature-level verification.
 - A5 deployment/release: prohibited.
