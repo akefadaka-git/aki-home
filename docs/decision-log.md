@@ -11,7 +11,8 @@ This file is the index of durable project decisions. Each material decision must
 | ADR-0005 | Phase gates, evidence, and release governance | Accepted | [0005](decisions/0005-project-governance.md) |
 | ADR-0006 | A2 Android platform and build baseline | Accepted for A3; min SDK/namespace provisional | [0006](decisions/0006-a2-platform-and-build-baseline.md) |
 | ADR-0007 | Initial Android build toolchain | Superseded in part by ADR-0008 | [0007](decisions/0007-build-toolchain.md) |
-| ADR-0008 | Stable Android Gradle Plugin correction | Accepted; AGP 9.5.1 replaces unpublished stable 9.6.0 pin | [0008](decisions/0008-stable-agp-correction.md) |
+| ADR-0008 | Stable Android Gradle Plugin correction | Accepted; Compose BOM pin superseded by ADR-0009 | [0008](decisions/0008-stable-agp-correction.md) |
+| ADR-0009 | Compose BOM compatibility with API 37.0 | Accepted; BOM 2026.09.00 replaces API 37.1-requiring BOM | [0009](decisions/0009-compose-bom-api-compatibility.md) |
 
 ## Recording rule
 
