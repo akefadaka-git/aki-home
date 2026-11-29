@@ -37,7 +37,7 @@ The latest Compose BOM 2026.11.01 resolves Compose 1.13.0, and CI demonstrated t
 - AAR metadata failure: workflow run [46261264405](https://github.com/akefadaka-git/aki-home/actions/runs/46261264405), commit `5b8eea0b0c894dc26bd6c72ce3b8e354c147b67c`.
 - Compose UI 1.12 release notes: https://developer.android.com/jetpack/androidx/releases/compose-ui
 - Compose BOM 2026.09.00 mapping: https://developer.android.com/develop/ui/compose/bom/bom-mapping
-- Corrected build verification: pending next exact-SHA CI run.
+- Corrected build verification: passed in workflow run [46261452640](https://github.com/akefadaka-git/aki-home/actions/runs/46261452640), source SHA `155e419e120dcf17b348d6ca5aad28e34f7b555b`; both `testDebugUnitTest` and `assembleDebug` succeeded.
 
 ## Consequences
 
